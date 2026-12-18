@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+review_queue.jsonl
+.env
