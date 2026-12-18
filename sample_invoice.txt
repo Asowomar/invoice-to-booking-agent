@@ -1,0 +1,17 @@
+Kantoorhuis Limburg B.V.
+Voorbeeldstraat 1, 6131 AA Sittard
+KvK 00000000 - this is a made-up sample invoice
+
+FACTUUR
+Factuurnummer: 2026-1187
+Factuurdatum: 01-12-2026
+Vervaldatum: 31-12-2026
+
+Omschrijving                 Netto      BTW     Bedrag
+5x bureaustoel Ergo          1.250,00   21%     1.512,50
+Koffiebonen 4 kg                40,00    9%        43,60
+
+Subtotaal                    1.290,00
+BTW 21%                        262,50
+BTW 9%                           3,60
+Totaal te betalen            1.556,10
